@@ -51,7 +51,7 @@
 #include <string>
 #include <vector>
 
-#include "aze_balance_controller/laws/balance_law.hpp"
+#include "aze_robot_wheel_biped/laws/balance_law.hpp"
 #include "controller_interface/controller_interface.hpp"
 #include "geometry_msgs/msg/twist_stamped.hpp"
 #include "realtime_tools/realtime_buffer.hpp"
@@ -61,7 +61,7 @@
 #include "std_srvs/srv/set_bool.hpp"
 #include "std_srvs/srv/trigger.hpp"
 
-namespace aze_balance_controller
+namespace aze_robot_wheel_biped
 {
 
 class BalanceController : public controller_interface::ControllerInterface
@@ -155,4 +155,4 @@ private:
   std::deque<std::string> pending_states_;   // every mode change, published in order
 };
 
-}  // namespace aze_balance_controller
+}  // namespace aze_robot_wheel_biped

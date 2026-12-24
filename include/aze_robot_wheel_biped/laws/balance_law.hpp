@@ -13,7 +13,7 @@
 #include "rcl_interfaces/msg/parameter_descriptor.hpp"
 #include "rclcpp_lifecycle/lifecycle_node.hpp"
 
-namespace aze_balance_controller
+namespace aze_robot_wheel_biped
 {
 
 struct BalanceInput
@@ -75,4 +75,4 @@ public:
 // the known laws; returns nullptr for an unknown name
 std::unique_ptr<BalanceLaw> make_law(const std::string & name);
 
-}  // namespace aze_balance_controller
+}  // namespace aze_robot_wheel_biped

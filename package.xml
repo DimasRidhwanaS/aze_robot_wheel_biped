@@ -1,11 +1,12 @@
 <?xml version="1.0"?>
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
-  <name>aze_balance_controller</name>
+  <name>aze_robot_wheel_biped</name>
   <version>0.1.0</version>
-  <description>Balance controller for Aze wheeled bipeds (ros2_control, simulator only for now).
-    Keeps the robot upright on its wheels and drives it from /cmd_vel. The control law is
-    pluggable (pid now, lqr later).</description>
+  <description>Brain of the Aze wheeled biped: balance, jump and backflip (ros2_control
+    controller, simulator only for now), plus its tuning and test tools. Keeps the robot upright
+    on its wheels and drives it from /cmd_vel. The control law is pluggable (pid now, lqr later).
+    Pulled into aze_multipurpose_robot/src/ by aze.repos; its body is in aze_robot_model.</description>
   <maintainer email="todo@example.com">Aze</maintainer>
   <license>Apache-2.0</license>
 
@@ -21,12 +22,14 @@
   <depend>std_msgs</depend>
   <depend>std_srvs</depend>
 
-  <!-- tuning tools: scripts/balance_test.py, scripts/tuner.py, scripts/plot.py, launch/tune.launch.py, launch/plot.launch.py -->
+  <!-- tools: scripts/balance_test.py, tuner.py, plot.py, start_low.py, leg_demo.py; launch/tune, plot -->
   <exec_depend>rclpy</exec_depend>
   <exec_depend>rcl_interfaces</exec_depend>
   <exec_depend>mujoco_ros2_control_msgs</exec_depend>
   <exec_depend>python3-matplotlib</exec_depend>
   <exec_depend>python3-tk</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
 
   <export>
     <build_type>ament_cmake</build_type>

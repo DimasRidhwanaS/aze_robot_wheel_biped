@@ -1,9 +1,9 @@
-#include "aze_balance_controller/laws/pid_law.hpp"
+#include "aze_robot_wheel_biped/laws/pid_law.hpp"
 
 #include <algorithm>
 #include <cmath>
 
-namespace aze_balance_controller
+namespace aze_robot_wheel_biped
 {
 
 namespace
@@ -96,4 +96,4 @@ BalanceOutput PidLaw::update(const BalanceInput & in)
   return out;
 }
 
-}  // namespace aze_balance_controller
+}  // namespace aze_robot_wheel_biped

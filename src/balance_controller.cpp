@@ -1,4 +1,4 @@
-#include "aze_balance_controller/balance_controller.hpp"
+#include "aze_robot_wheel_biped/balance_controller.hpp"
 
 #include <algorithm>
 #include <cmath>
@@ -6,7 +6,7 @@
 
 #include "pluginlib/class_list_macros.hpp"
 
-namespace aze_balance_controller
+namespace aze_robot_wheel_biped
 {
 
 using controller_interface::CallbackReturn;
@@ -686,6 +686,6 @@ controller_interface::return_type BalanceController::update(const rclcpp::Time &
   return controller_interface::return_type::OK;
 }
 
-}  // namespace aze_balance_controller
+}  // namespace aze_robot_wheel_biped
 
-PLUGINLIB_EXPORT_CLASS(aze_balance_controller::BalanceController, controller_interface::ControllerInterface)
+PLUGINLIB_EXPORT_CLASS(aze_robot_wheel_biped::BalanceController, controller_interface::ControllerInterface)

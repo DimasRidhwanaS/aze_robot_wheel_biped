@@ -1,6 +1,6 @@
-<library path="aze_balance_controller">
-  <class name="aze_balance_controller/BalanceController"
-         type="aze_balance_controller::BalanceController"
+<library path="aze_robot_wheel_biped">
+  <class name="aze_robot_wheel_biped/BalanceController"
+         type="aze_robot_wheel_biped::BalanceController"
          base_class_type="controller_interface::ControllerInterface">
     <description>Keeps a wheeled biped upright and drives it from /cmd_vel (pluggable law: pid).</description>
   </class>

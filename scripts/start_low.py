@@ -10,7 +10,7 @@ under the body) on the floor:
 
 Runs by itself at the start of every MuJoCo run (balance:=true). Run it again any time
 the robot has fallen over (the tuner's Restart button does: legs fold first, then this):
-    ros2 run aze_simulator start_low.py
+    ros2 run aze_robot_wheel_biped start_low.py
 
 It moves only the body (set_free_joint_state), never reset_world: a world reset rewinds the
 simulator clock, and the robot's joint states and TF stall after a big jump back in time.

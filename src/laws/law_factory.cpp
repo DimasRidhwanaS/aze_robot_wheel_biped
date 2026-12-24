@@ -1,7 +1,7 @@
-#include "aze_balance_controller/laws/balance_law.hpp"
-#include "aze_balance_controller/laws/pid_law.hpp"
+#include "aze_robot_wheel_biped/laws/balance_law.hpp"
+#include "aze_robot_wheel_biped/laws/pid_law.hpp"
 
-namespace aze_balance_controller
+namespace aze_robot_wheel_biped
 {
 
 std::unique_ptr<BalanceLaw> make_law(const std::string & name)
@@ -13,4 +13,4 @@ std::unique_ptr<BalanceLaw> make_law(const std::string & name)
   return nullptr;
 }
 
-}  // namespace aze_balance_controller
+}  // namespace aze_robot_wheel_biped

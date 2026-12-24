@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Slider window for the balance controller's gains: move a slider, the robot uses it at once.
 
-    ros2 run aze_balance_controller tuner.py            (also opened by tune.launch.py)
+    ros2 run aze_robot_wheel_biped tuner.py            (also opened by tune.launch.py)
 
 Every live parameter of /balance_controller gets a slider (range from the controller) and a box
 to type an exact value, grouped Tilt / Speed / Yaw / Limits / Legs. Refused values (outside the
@@ -199,7 +199,7 @@ class App:
             return
         self.status('Restarting: legs folding, then back on the floor ...')
         # give the legs time to fold, then put the robot upright on the floor (as at launch)
-        self.root.after(1500, lambda: subprocess.Popen(['ros2', 'run', 'aze_simulator', 'start_low.py']))
+        self.root.after(1500, lambda: subprocess.Popen(['ros2', 'run', 'aze_robot_wheel_biped', 'start_low.py']))
 
     def status(self, text, error=False):
         self.msg.configure(text=text, foreground='#c00' if error else '#060')

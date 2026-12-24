@@ -4,9 +4,9 @@
 Needs MuJoCo with the balance controller running. For the hit, also one droppable box:
     ros2 launch aze_interface main.launch.py use_sim:=true simulator:=mujoco drop_objects:=1 drop_shape:=box
 Then:
-    ros2 run aze_balance_controller balance_test.py
-    ros2 run aze_balance_controller balance_test.py --log ~/tuning.csv    # also add a line to a CSV
-    ros2 run aze_balance_controller balance_test.py --skip hit --speed 0.4
+    ros2 run aze_robot_wheel_biped balance_test.py
+    ros2 run aze_robot_wheel_biped balance_test.py --log ~/tuning.csv    # also add a line to a CSV
+    ros2 run aze_robot_wheel_biped balance_test.py --skip hit --speed 0.4
 
 Change gains in between with ros2 param set /balance_controller <name> <value> (no relaunch).
 

@@ -5,9 +5,9 @@
 //   yaw loop   (PI):  turn-rate error  -> torque difference between the wheels
 #pragma once
 
-#include "aze_balance_controller/laws/balance_law.hpp"
+#include "aze_robot_wheel_biped/laws/balance_law.hpp"
 
-namespace aze_balance_controller
+namespace aze_robot_wheel_biped
 {
 
 class PidLaw : public BalanceLaw
@@ -28,4 +28,4 @@ private:
   double speed_i_ = 0.0, yaw_i_ = 0.0, speed_filtered_ = 0.0;
 };
 
-}  // namespace aze_balance_controller
+}  // namespace aze_robot_wheel_biped

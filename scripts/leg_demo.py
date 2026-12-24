@@ -8,7 +8,7 @@ Cycles two motions on all four hips (smooth sine waves), 8 s each:
 
 Best on the test stand (body fixed in the air):
     ros2 launch aze_interface main.launch.py use_sim:=true simulator:=mujoco test_stand:=true
-    ros2 run aze_simulator leg_demo.py
+    ros2 run aze_robot_wheel_biped leg_demo.py
 Ctrl+C returns the legs to the standing pose.
 """
 import math

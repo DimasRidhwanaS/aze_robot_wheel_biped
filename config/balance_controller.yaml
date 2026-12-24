@@ -2,7 +2,7 @@
 # aze_interface/config/<robot>/hardware.yaml (same keys under balance_controller).
 balance_controller:
   ros__parameters:
-    type: aze_balance_controller/BalanceController
+    type: aze_robot_wheel_biped/BalanceController
     left_wheel_joint: left_wheel_joint
     right_wheel_joint: right_wheel_joint
     imu_sensor: imu_sensor

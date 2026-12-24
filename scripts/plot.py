@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Live plot of the balance controller in one window: tilt, speed and wheel torque, stacked.
 
-    ros2 run aze_balance_controller plot.py              (also opened by tune.launch.py)
-    ros2 run aze_balance_controller plot.py --window 20  # seconds shown
+    ros2 run aze_robot_wheel_biped plot.py              (also opened by tune.launch.py)
+    ros2 run aze_robot_wheel_biped plot.py --window 20  # seconds shown
 
   tilt    pitch and pitch target (deg, + = nose down). Tilt loop: pitch should follow the target
   speed   measured speed and the (ramped) speed command (m/s). Speed loop
